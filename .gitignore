@@ -4,3 +4,4 @@ __pycache__/
 *.zip
 data/raw/*.csv
 *.pkl
+data/raw/ 
