@@ -164,7 +164,7 @@ zippto-night-owl/
 
 &#x20; - **Bonus 2 (4-Week Forecast, W17–W20):** Linear trend `−51.6 orders/wk` (`R² = 0.705, p = 0.0091`) → **3,436 / 3,384 / 3,332 / 3,281** · Flat last-4-week mean: **3,570/wk** (95% band: `3,478–3,662`).
 
-### Day 4 — Dec 24, 2026: Live Streamlit Dashboard (Pending)
+### Day 4 — Dec 24, 2026: Live Streamlit Dashboard (Completed)
 
 ### Day 5 — Dec 25–26, 2026: Final PDF Report, CFO Memo & Walkthrough Prep (Pending)
 
@@ -190,6 +190,6 @@ python src/05_bonus_analysis.py
 
 ## Live Links
 
-- **Dashboard:** TBD (Day 4 — Streamlit Community Cloud)
+- **Dashboard:** https://zippto-night-owl-m2b75zc7xwcrqz4yhgem59.streamlit.app/
 
 - **Report & 1-Page CFO Memo:** TBD (Day 5 — Public PDF in `reports/`)
