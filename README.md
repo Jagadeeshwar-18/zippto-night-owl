@@ -166,7 +166,7 @@ zippto-night-owl/
 
 ### Day 4 — Dec 24, 2026: Live Streamlit Dashboard (Completed)
 
-### Day 5 — Dec 25–26, 2026: Final PDF Report, CFO Memo & Walkthrough Prep (Pending)
+### Day 5 — Dec 25, 2026: Final PDF Report, CFO Memo & Submission Ready (Completed)
 
 ---
 
@@ -192,4 +192,4 @@ python src/05_bonus_analysis.py
 
 - **Dashboard:** https://zippto-night-owl-m2b75zc7xwcrqz4yhgem59.streamlit.app/
 
-- **Report & 1-Page CFO Memo:** TBD (Day 5 — Public PDF in `reports/`)
+- **Report & 1-Page CFO Memo:** https://github.com/Jagadeeshwar-18/zippto-night-owl/blob/main/reports/zippto_night_owl_report.pdf
